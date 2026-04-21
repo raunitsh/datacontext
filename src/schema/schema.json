@@ -1,0 +1,7 @@
+{
+  "User": {
+    "Name":     "string",
+    "Age":      "int",
+    "RoleID":   "int"
+  }
+}
